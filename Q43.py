@@ -1,0 +1,13 @@
+# Assignment No. 5
+# Question No. 43
+# Python Programming Assignment - B.Tech CSE (2nd Year)
+
+import os
+
+old_name = input("Enter current file name: ")
+new_name = input("Enter new file name: ")
+if os.path.exists(old_name):
+    os.rename(old_name, new_name)
+    print("File renamed successfully.")
+else:
+    print("File does not exist.")
